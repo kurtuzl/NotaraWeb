@@ -16,7 +16,13 @@ A notes web application for creating, organizing, and finding notes.
 
 ## About
 
-Notara Web lets you write notes and keep them in order with categories, colors, and pins. You can search your notes, archive the old ones, and choose how they are shown on the page. There is no login, so everyone who opens the app uses the same workspace.
+Notara Web is a notes app we made as a team.
+
+Most of us keep notes in many places: in notebooks, on sticky notes, and in different apps on our phones. When we need something, it takes time to find it. We wanted one simple place where notes are easy to write, sort, and find again.
+
+In Notara, you can write a note and give it a category, a color, and a pin. Pinned notes stay at the top, so the important ones are always easy to see. You can search by title or content, filter your notes, and move old ones to the archive instead of deleting them. You can also view your notes as a board, a grid, or a list, whichever you like best.
+
+We built it with Laravel and MySQL using the MVC pattern, so each part of the app has a clear job. There is no login, so everyone who opens the app shares the same workspace. Checklists and keyboard shortcuts make it quicker to use every day.
 
 **Team:** Alpuerto · Pabellosa · Padolina
 
